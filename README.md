@@ -1,34 +1,33 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# The Last Alibi
 
-# Run and deploy your AI Studio app
+A detective game I designed and am still developing. **Work in progress.**
 
-This contains everything you need to run your app locally.
+[Play the live demo](https://the-last-alibi-ecru.vercel.app)
 
-View your app in AI Studio: https://ai.studio/apps/73a1ae11-0132-4588-bac8-3350d20b9e9b
+## About
 
-## Run Locally
+The Last Alibi is a browser-based detective game. The live demo shows the current version, which I keep improving.
 
-**Prerequisites:** Node.js (v18+)
+## How it was built
+
+The idea and design are mine. I built the first version with Google AI Studio and I am extending and refining it. A built-in simulation engine means the game is playable without an API key. An optional Gemini API key adds AI-generated content.
+
+## Built with
+
+TypeScript, Vite, Google AI Studio, Gemini API (optional), deployed on Vercel
+
+## Run it locally
+
+Requires Node.js 18 or newer.
 
 1. Install dependencies:
-   ```bash
    npm install
-   ```
-
-2. *(Optional)* Add your Gemini API key in [.env](file:///C:/Users/Admin/Downloads/the-last-alibi/.env) or `.env.local`:
-   ```bash
+2. (Optional) Add a Gemini API key to a `.env.local` file:
    GEMINI_API_KEY="your-api-key-here"
-   ```
-   > **Note:** The app includes a built-in procedural simulation engine, so it runs and is fully playable even without an API key!
-
-3. Start the application:
-   ```bash
+3. Start the app:
    npm run dev
-   ```
+4. Open http://localhost:3000
 
-4. Open your browser and navigate to:
-   ```
-   http://localhost:3000
-   ```
+## Status
+
+This is an early version, so expect rough edges. I am still adding to it.
